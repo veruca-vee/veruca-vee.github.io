@@ -4,3 +4,8 @@ description: Notes on sequences, systems, and other things that can't loop.
 markdown: kramdown
 theme: minima
 url: "https://blog.verucaservices.com"
+email: hello@verucaservices.com
+show_excerpts: true
+header_pages:
+  - archive.md
+  - about.md

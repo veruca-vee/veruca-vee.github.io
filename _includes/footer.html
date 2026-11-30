@@ -1,0 +1,33 @@
+<footer class="site-footer h-card">
+  <data class="u-url" href="{{ "/" | relative_url }}"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading"><span class="site-sigil" aria-hidden="true">&#9790;&#9789;</span> {{ site.title | escape }}</h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">{{ site.author | escape }}</li>
+          <li><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li><a href="https://verucaservices.com/r/blog">verucaservices.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-2">
+        <ul class="social-media-list">
+          <li><a href="https://www.instagram.com/verucaservices">Instagram: @verucaservices</a></li>
+          <li><a href="https://www.facebook.com/verucaservices">Facebook: @verucaservices</a></li>
+          <li><a href="https://www.threads.net/@verucaservices">Threads: @verucaservices</a></li>
+          <li><a href="{{ "/feed.xml" | relative_url }}">RSS feed</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-3">
+        <p>{{- site.description | escape -}}</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>

@@ -1,0 +1,193 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@import "minima";
+
+/*
+  Veruca Velharin blog theme overrides
+  Palette: Carmine Season blood witch — snow bone white #EDE8DC,
+  charcoal #232323, scarlet #C1272D, coral scarlet #D97B7F,
+  deep crimson #B3122E, dried blood #7A0E20 (hover).
+*/
+
+$vv-bone: #EDE8DC;
+$vv-charcoal: #232323;
+$vv-scarlet: #C1272D;
+$vv-coral: #D97B7F;
+$vv-crimson: #B3122E;
+$vv-blood: #7A0E20;
+$vv-serif: Georgia, "Times New Roman", "Nimbus Roman", serif;
+
+body {
+  background-color: $vv-bone;
+  color: $vv-charcoal;
+  font-family: $vv-serif;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, h6,
+.site-title, .post-title, .post-link, .footer-heading {
+  font-family: $vv-serif;
+}
+
+h1 { font-size: 2.4em; line-height: 1.2; }
+h2 { font-size: 1.8em; line-height: 1.25; border-bottom: 1px solid $vv-coral; padding-bottom: 0.15em; }
+h3 { font-size: 1.4em; line-height: 1.3; }
+
+a {
+  color: $vv-scarlet;
+  text-decoration: none;
+
+  &:visited { color: $vv-crimson; }
+  &:hover {
+    color: $vv-blood;
+    text-decoration: underline;
+  }
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid $vv-coral;
+  margin: 2em 0;
+}
+
+blockquote {
+  border-left: 4px solid $vv-coral;
+  color: $vv-crimson;
+}
+
+code, pre {
+  background-color: darken($vv-bone, 5%);
+}
+
+/* Header band: deep crimson, bone text */
+
+.site-header {
+  background-color: $vv-crimson;
+  border-top: 4px solid $vv-scarlet;
+  border-bottom: 1px solid $vv-scarlet;
+}
+
+.site-title {
+  color: $vv-bone;
+  font-size: 1.7em;
+  letter-spacing: 0.01em;
+
+  &:visited { color: $vv-bone; }
+  &:hover { color: $vv-coral; text-decoration: none; }
+}
+
+.site-sigil {
+  color: $vv-coral;
+  font-size: 0.85em;
+  letter-spacing: 0.08em;
+}
+
+.site-nav {
+  .page-link {
+    color: $vv-bone;
+
+    &:hover { color: $vv-coral; text-decoration: none; }
+  }
+
+  .menu-icon > svg path { fill: $vv-bone; }
+
+  @media screen and (max-width: 600px) {
+    background-color: $vv-crimson;
+    border: 1px solid $vv-scarlet;
+
+    .page-link { color: $vv-bone; }
+  }
+}
+
+/* Footer band: deep crimson, bone text */
+
+.site-footer {
+  background-color: $vv-crimson;
+  border-top: 4px solid $vv-scarlet;
+  color: $vv-bone;
+
+  a {
+    color: $vv-coral;
+
+    &:visited { color: $vv-coral; }
+    &:hover { color: $vv-bone; }
+  }
+
+  .footer-heading { color: $vv-bone; border-bottom: none; }
+  .footer-col { color: $vv-bone; }
+}
+
+/* Home page */
+
+.home-intro {
+  border-bottom: 2px solid $vv-scarlet;
+  margin-bottom: 1.6em;
+  padding-bottom: 0.9em;
+}
+
+.home-title {
+  font-size: 2.6em;
+  margin-bottom: 0.1em;
+}
+
+.home-tagline {
+  color: $vv-crimson;
+  font-size: 1.2em;
+  font-style: italic;
+  margin: 0;
+}
+
+.post-list-heading {
+  border-bottom: none;
+  color: $vv-crimson;
+  font-size: 1.5em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.post-list {
+  > li {
+    border-bottom: 1px solid $vv-coral;
+    margin-bottom: 1.6em;
+    padding-bottom: 1.2em;
+  }
+
+  h3 { margin-bottom: 0.2em; }
+}
+
+.post-link {
+  color: $vv-charcoal;
+  font-size: 1.45em;
+  line-height: 1.25;
+
+  &:visited { color: $vv-charcoal; }
+  &:hover { color: $vv-blood; text-decoration: none; }
+}
+
+.post-meta {
+  color: lighten($vv-charcoal, 38%);
+  font-size: 0.95em;
+  letter-spacing: 0.03em;
+}
+
+.post-excerpt {
+  color: lighten($vv-charcoal, 15%);
+  margin-top: 0.3em;
+
+  p { margin-bottom: 0.4em; }
+}
+
+.rss-subscribe { color: lighten($vv-charcoal, 30%); }
+
+/* Post pages */
+
+.post-title {
+  font-size: 2.5em;
+  line-height: 1.15;
+}
+
+.post-content {
+  h2 { margin-top: 1.4em; }
+}
