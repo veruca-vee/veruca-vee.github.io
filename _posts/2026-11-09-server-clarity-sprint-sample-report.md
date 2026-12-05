@@ -5,7 +5,7 @@ date: 2026-11-09
 author: Veruca Velharin
 ---
 
-*Sample report built on a test server. The format, checks and depth are exactly what a Sprint client receives.*
+*Sample report built on a test server. The format, checks and depth are what a Sprint client receives.*
 
 ## About this engagement
 
